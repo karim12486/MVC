@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<h2>Welcome, @ViewBag.UserName </h2>
+<p>You are successfully logged in.</p>
+<a href="/Department/Index" class="btn btn-primary">Go to Departments</a>
+<form asp-action="Logout" method="post">
+    <button type="submit" class="btn btn-danger mt-3">Logout</button>
+</form>
